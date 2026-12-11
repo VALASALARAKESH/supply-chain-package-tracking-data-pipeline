@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "event_id": "evt-9d3a-001",
+  "package_id": "PKG-100245",
+  "scan_type": "HUB_ARRIVAL",
+  "location_id": "HYD-HUB-02",
+  "device_id": "SCN-048",
+  "device_sequence": 128,
+  "event_time": "2026-12-10T08:30:00Z",
+  "ingested_at": "2026-12-10T09:05:00Z",
+  "carrier_id": "CARRIER-01"
+}
