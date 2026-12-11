@@ -51,7 +51,7 @@ The two-minute target cannot include an arbitrary offline period: the backend ca
 
 ### Reference architecture
 
-![Supplied supply chain and package tracking architecture](assets/architecture.png)
+![Supplied supply chain and package tracking architecture](architecture.png)
 
 *Reference image supplied with the design exercise. The diagram below clarifies the proposed data flow, including the durable state store, independent archive consumer and cache update path. Verify permission before republishing the supplied image in a public repository; the Mermaid diagram is an alternative.*
 
@@ -340,10 +340,8 @@ This repository currently contains architecture documentation and an illustrativ
 ```text
 supply-chain-package-tracking-data-pipeline/
 ├── README.md
-├── assets/
-│   └── architecture.png
-└── examples/
-    └── scan-event.json
+├── architecture.png
+└── scan-event.json
 ```
 
 ## References
