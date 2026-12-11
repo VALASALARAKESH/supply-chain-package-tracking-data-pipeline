@@ -134,7 +134,7 @@ Redshift is selected as the warehouse to match the supplied AWS diagram. Snowfla
 
 ## Event contract and data model
 
-Example fictional scan event ([JSON file](examples/scan-event.json)):
+Example fictional scan event ([JSON file](scan-event.json)):
 
 ```json
 {
